@@ -1,5 +1,9 @@
 # Execution Proofs
 
+> **Current status:** kept for reference; no new features are planned here. For the maintained way to check that an agent's work matches the written steps, see [soplint](https://github.com/zaxardery8011-design/soplint).
+>
+> **現在的定位：** 這個 repo 保留作參考，不再加新功能。要用持續維護的方式檢查 agent 做的事有沒有照寫好的步驟走，請到 [soplint](https://github.com/zaxardery8011-design/soplint)。
+
 Execution Proofs is a local MCP server that verifies whether an AI agent's completion claim is source-bound to real output artifacts at runtime. It checks the existence of claimed files and, when requested, whether those files were modified within a freshness window.
 
 The core verifier supports both ESM `import` and CommonJS `require` consumers.
